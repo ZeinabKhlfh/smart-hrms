@@ -37,7 +37,6 @@ Access is controlled through authentication and role-based middleware.
 - **Frontend:** Blade Templates, HTML, CSS, JavaScript, Bootstrap 5
 - **Database:** MySQL
 - **Development Tools:** Visual Studio Code, Composer, Git, GitHub
-- **API Testing Tool:** Postman (if used during development)
 
 ## Database
 
@@ -66,8 +65,6 @@ Main database tables include:
 
 ## Installation and Setup
 
-Follow these steps to run the project locally.
-
 ### 1. Clone the repository
 
 ```bash
@@ -90,11 +87,7 @@ php artisan key:generate
 
 Update the database settings in your `.env` file with your local MySQL database credentials.
 
-Create a MySQL database named:
-
-```text
-smart_hrms
-```
+Create a MySQL database named `smart_hrms`.
 
 ### 4. Run database migrations
 
@@ -115,11 +108,9 @@ npm run build
 php artisan serve
 ```
 
-Open the application in your browser:
+Open the application at:
 
-```text
-http://127.0.0.1:8000
-```
+`http://127.0.0.1:8000`
 
 ## Project Structure
 
@@ -138,7 +129,6 @@ smart-hrms/
 ├── resources/
 │   └── views/
 ├── routes/
-│   └── web.php
 ├── tests/
 ├── .env.example
 ├── artisan
@@ -148,7 +138,7 @@ smart-hrms/
 
 ## Screenshots
 
-Screenshots of the application interface can be added here to demonstrate the dashboard and main HR modules.
+Screenshots of the application interface will be added here.
 
 ## Project Repository
 
