@@ -1,0 +1,90 @@
+
+/* General Page Styling */
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* Navigation Bar */
+.navbar {
+    padding: 15px 20px;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #ffffff;
+    min-height: 100vh;
+    border-right: 1px solid #ddd;
+}
+
+.sidebar h5 {
+    color: #243b55;
+    font-weight: bold;
+}
+
+.sidebar .nav-link {
+    color: #555;
+    padding: 12px 15px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+.sidebar .nav-link:hover {
+    background-color: #e8eef5;
+    color: #243b55;
+}
+
+.sidebar .nav-link.active {
+    background-color: #243b55;
+    color: white;
+}
+
+/* Dashboard Cards */
+.dashboard-card {
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-3px);
+}
+
+.dashboard-card h2 {
+    color: #243b55;
+    font-weight: bold;
+}
+
+/* Attendance Table */
+.card {
+    border-radius: 10px;
+    border: none;
+}
+
+.card-header {
+    background-color: #ffffff;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.table th,
+.table td {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .sidebar {
+        min-height: auto;
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+    }
+}
