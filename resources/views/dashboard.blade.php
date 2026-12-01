@@ -132,42 +132,46 @@
                 <!-- Statistics Cards -->
                 <div class="row">
 
+                    <!-- Total Active Employees -->
                     <div class="col-md-6 col-xl-3 mb-3">
                         <div class="card dashboard-card">
                             <div class="card-body">
                                 <h6 class="text-muted">Total Employees</h6>
-                                <h2>125</h2>
-                                <p>Registered employees</p>
+                                <h2>{{ $totalEmployees }}</h2>
+                                <p>Active employees</p>
                             </div>
                         </div>
                     </div>
 
+                    <!-- Present Today -->
                     <div class="col-md-6 col-xl-3 mb-3">
                         <div class="card dashboard-card">
                             <div class="card-body">
                                 <h6 class="text-muted">Present Today</h6>
-                                <h2>108</h2>
-                                <p>Employees present</p>
+                                <h2>{{ $presentToday }}</h2>
+                                <p>Employees marked present today</p>
                             </div>
                         </div>
                     </div>
 
+                    <!-- Pending Leave Requests -->
                     <div class="col-md-6 col-xl-3 mb-3">
                         <div class="card dashboard-card">
                             <div class="card-body">
                                 <h6 class="text-muted">Leave Requests</h6>
-                                <h2>12</h2>
+                                <h2>{{ $pendingLeaves }}</h2>
                                 <p>Pending requests</p>
                             </div>
                         </div>
                     </div>
 
+                    <!-- Total Departments -->
                     <div class="col-md-6 col-xl-3 mb-3">
                         <div class="card dashboard-card">
                             <div class="card-body">
                                 <h6 class="text-muted">Departments</h6>
-                                <h2>8</h2>
-                                <p>Active departments</p>
+                                <h2>{{ $totalDepartments }}</h2>
+                                <p>Total departments</p>
                             </div>
                         </div>
                     </div>

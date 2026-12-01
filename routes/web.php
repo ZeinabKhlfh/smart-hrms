@@ -11,6 +11,7 @@ use App\Http\Controllers\PayrollController;
 use App\Http\Controllers\JobVacancyController;
 use App\Http\Controllers\PerformanceReviewController;
 use App\Http\Controllers\UserController;
+use App\Http\Controllers\DashboardController;
 
 
 /*
@@ -41,15 +42,11 @@ Route::middleware('auth')->group(function () {
     | Dashboard
     |--------------------------------------------------------------------------
     */
+Route::get('/', function () {
+    return redirect('/dashboard');
+});
 
-    Route::get('/', function () {
-        return redirect('/dashboard');
-    });
-
-    Route::get('/dashboard', function () {
-        return view('dashboard');
-    });
-
+Route::get('/dashboard', [DashboardController::class, 'index']);
 
     /*
     |--------------------------------------------------------------------------
