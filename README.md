@@ -1,59 +1,161 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Smart Human Resource Management System (Smart HRMS)
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+A web-based Human Resource Management System developed using **Laravel 12**, **PHP**, and **MySQL**. The system helps manage employee information and daily HR operations through a centralized application with role-based access.
 
-## About Laravel
+## Project Overview
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Smart HRMS provides an organized platform for managing employee records, attendance, leave requests, payroll, recruitment, and performance reviews.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+The application includes four user roles with different access permissions: Administrator, HR Officer, Manager, and Employee.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Main Features
 
-## Learning Laravel
+- **Dashboard:** Provides an overview based on the user's role.
+- **Employee Management:** Create, view, update, and manage employee records.
+- **Department Management:** Organize departments and their information.
+- **Attendance Management:** Record and manage employee attendance, check-in, and check-out.
+- **Leave Management:** Submit, review, approve, and reject leave requests.
+- **Payroll Management:** Manage employee payroll records and salary calculations.
+- **Recruitment Management:** Create and manage job vacancies.
+- **Performance Reviews:** Record and manage employee performance evaluations.
+- **User Management:** Manage application users and their roles.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+## User Roles
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+| Role | Main Permissions |
+|---|---|
+| Administrator | Full system access and user management |
+| HR Officer | Manage HR operations and employee records |
+| Manager | Access department-related information and manage relevant requests and reviews |
+| Employee | Access personal records, attendance, leave requests, payroll, and performance reviews; view job vacancies |
 
-## Laravel Sponsors
+Access is controlled through authentication and role-based middleware.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## Technologies Used
 
-### Premium Partners
+- **Backend:** PHP, Laravel 12
+- **Frontend:** Blade Templates, HTML, CSS, JavaScript, Bootstrap 5
+- **Database:** MySQL
+- **Development Tools:** Visual Studio Code, Composer, Git, GitHub
+- **API Testing Tool:** Postman (if used during development)
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+## Database
 
-## Contributing
+The application uses MySQL to store and manage HR information.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Main database tables include:
 
-## Code of Conduct
+- Users
+- Employees
+- Departments
+- Attendances
+- Leave Requests
+- Payrolls
+- Performance Reviews
+- Job Vacancies
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## Security Features
 
-## Security Vulnerabilities
+- User authentication
+- Role-based access control
+- Server-side form validation
+- CSRF protection
+- Password hashing
+- Mass assignment protection
+- Employee deletion restrictions to preserve linked HR records
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## Installation and Setup
 
-## License
+Follow these steps to run the project locally.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/ZeinabKhlfh/smart-hrms.git
+cd smart-hrms
+```
+
+### 2. Install PHP dependencies
+
+```bash
+composer install
+```
+
+### 3. Configure the environment
+
+```bash
+cp .env.example .env
+php artisan key:generate
+```
+
+Update the database settings in your `.env` file with your local MySQL database credentials.
+
+Create a MySQL database named:
+
+```text
+smart_hrms
+```
+
+### 4. Run database migrations
+
+```bash
+php artisan migrate
+```
+
+### 5. Install frontend dependencies
+
+```bash
+npm install
+npm run build
+```
+
+### 6. Start the Laravel development server
+
+```bash
+php artisan serve
+```
+
+Open the application in your browser:
+
+```text
+http://127.0.0.1:8000
+```
+
+## Project Structure
+
+```text
+smart-hrms/
+├── app/
+│   ├── Http/
+│   │   ├── Controllers/
+│   │   └── Middleware/
+│   └── Models/
+├── bootstrap/
+├── config/
+├── database/
+│   └── migrations/
+├── public/
+├── resources/
+│   └── views/
+├── routes/
+│   └── web.php
+├── tests/
+├── .env.example
+├── artisan
+├── composer.json
+└── README.md
+```
+
+## Screenshots
+
+Screenshots of the application interface can be added here to demonstrate the dashboard and main HR modules.
+
+## Project Repository
+
+GitHub: https://github.com/ZeinabKhlfh/smart-hrms
+
+---
+
+**Smart HRMS — Human Resource Management System**
+
+Developed as an academic project using Laravel 12 and MySQL.
